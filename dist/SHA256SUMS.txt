@@ -1,0 +1,2 @@
+6b49f8a05ea0ffd635dbe21f805926844aaa09f5a2bdaae868f289989eaf44b5  TetherTray.exe
+d3d248a8df6d77305946c625a69019a3b2c790a2fe49c6e6c1112b520d55a9fe  TetherTray-Setup.exe

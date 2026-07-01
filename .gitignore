@@ -1,0 +1,7 @@
+*.log
+*.tmp
+*.zip
+*.pdb
+.vs/
+.vscode/
+Thumbs.db
